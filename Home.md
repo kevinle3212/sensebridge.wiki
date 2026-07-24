@@ -64,4 +64,4 @@ This page's rendered form is also published live at
 
 ---
 
-Need help? See [[`SUPPORT.md`](https://github.com/kevinle3212/sensebridge/blob/main/SUPPORT.md)](SUPPORT.md).
+Need help? See [`SUPPORT.md`](https://github.com/kevinle3212/sensebridge/blob/main/SUPPORT.md).
